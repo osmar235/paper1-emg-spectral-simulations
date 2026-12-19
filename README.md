@@ -14,7 +14,7 @@ The code demonstrates that changes in motor-unit action-potential propagation, s
 - `examples/`: quick starts that create only synthetic simulation outputs.
 - `docs/`: interpretation, reproducibility, data access, release instructions.
 
-See [experimental](experimental/) for 34 coded bilateral force recordings. EMG recordings and annotations are separate from this release.
+See [experimental](experimental/) for 34 coded bilateral force recordings and 32 surface EMG recordings. Event annotations remain separate.
 
 ## Install (Windows PowerShell / macOS / Linux)
 
@@ -53,7 +53,7 @@ This runs the published single-pool simulation kernel with two conduction settin
 
 ## Limits
 
-This simulation code illustrates numerical and physiological mechanisms under specified models. It does not localize common neural drive and is not a validated estimator of neural contribution from a single pair of interference EMG channels. See [data access](docs/DATA_ACCESS.md) for the scope of the public force dataset and requests for additional data.
+This simulation code illustrates numerical and physiological mechanisms under specified models. It does not localize common neural drive and is not a validated estimator of neural contribution from a single pair of interference EMG channels. See [data access](docs/DATA_ACCESS.md) for the scope of the public experimental dataset and requests for additional data.
 
 ## Citation and rights
 

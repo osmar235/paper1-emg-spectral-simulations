@@ -8,7 +8,7 @@
 
 ## Not publicly reproducible from this archive alone
 
-The public [force files](../experimental/) support independent analysis of the force trajectories. Full replication of the human analyses still requires the original adjudications, EMG and analysis materials. The archived simulation release is unchanged.
+The public [experimental files](../experimental/) support independent analysis of the force and EMG signals. Full replication of the human analyses still requires the original adjudications and analysis materials. The archived simulation release is unchanged.
 
 ## Interpretive safeguards
 
