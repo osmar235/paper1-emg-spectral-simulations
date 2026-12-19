@@ -8,7 +8,7 @@
 
 ## Not publicly reproducible from this archive alone
 
-All analyses of participant-level force/EMG signals (including V9 stages 0–3b) require private recordings. An author can rerun and compare those analyses privately. An independent reader cannot reproduce human numerical outcomes solely from the public source archive.
+The public [force files](../experimental/) support independent analysis of the force trajectories. Full replication of the human analyses still requires the original adjudications, EMG and analysis materials. The archived simulation release is unchanged.
 
 ## Interpretive safeguards
 
